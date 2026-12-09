@@ -1,0 +1,18 @@
+{
+  "name": "wavecord",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WaveCord — Discord client mod (installer + Electron main/preload + renderer) that syncs Yandex Music / VK Music playback from a phone into the Discord Listening status.",
+  "scripts": {
+    "build:renderer": "node esbuild.config.js",
+    "build": "node esbuild.config.js && cd installer && go build -ldflags \"-s -w\" -o ../WaveCordInstaller.exe ."
+  },
+  "devDependencies": {
+    "esbuild": "^0.23.0",
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "protobufjs": "^7.4.0",
+    "ws": "^8.18.0"
+  }
+}
