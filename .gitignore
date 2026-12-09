@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build artifacts (generated; do not commit)
+installer/mod/
+*.exe
+WaveCordInstaller
+WaveCordInstaller.exe
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Lockfiles are fine to commit, but keep package-lock out if you prefer:
+# (uncomment to ignore)
+# package-lock.json
